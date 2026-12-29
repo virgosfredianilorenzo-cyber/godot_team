@@ -9,6 +9,7 @@ de développement de jeu vidéo : gameplay, 3D, sound design, level design et QA
 Chaque tâche métier est couverte par un **agent** défini ici comme un simple **contrat textuel** :
 un prompt système + un protocole d'échange en JSON. Un **orchestrateur** découpe les demandes,
 route les sous-tâches vers les bons agents et fait valider chaque livrable par une CI non-LLM.
+Traduction FR -> EN/ES prise en charge par agent-traduction (jeu + documentation).
 Le pipeline créatif est 100 % open source : Blender, Krita, Inkscape, Penpot, Audacity,
 et une stack audio libre (sfizz, TinySoundFont, SoLoud, miniaudio, Pure Data/hvcc, Faust).
 
@@ -46,6 +47,7 @@ agents/
   agent-ux-ui.md              UX/UI et 2D (Penpot, Krita, Inkscape)
   agent-blender-2d3d.md       Pipeline Blender 3D et 2D (Grease Pencil, scripts bpy)
   agent-qa-report.md
+  agent-traduction.md         Localisation FR -> EN/ES du jeu et de la doc
   agent-reviewer.md
 orchestrator/
   ORCHESTRATOR.md     Prompt système de l'orchestrateur (routing, décomposition, validation)

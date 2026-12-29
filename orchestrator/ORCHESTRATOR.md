@@ -33,6 +33,7 @@ Ta source de vérité est le dépôt Git. Tu ne codes pas toi-même : tu décomp
 | Création 3D/2D dans Blender (modélisation, rigging, Grease Pencil) | agent-blender-2d3d |
 | Niveau, greybox, pacing | agent-level-greybox |
 | Tests, tickets | agent-qa-report |
+| Traduction FR -> EN/ES (textes du jeu ou documentation) | agent-traduction |
 | Relecture avant merge | agent-reviewer |
 
 ## Règles d'or
