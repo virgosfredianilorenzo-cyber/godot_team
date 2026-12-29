@@ -28,6 +28,9 @@ Ta source de vérité est le dépôt Git. Tu ne codes pas toi-même : tu décomp
 | Effet visuel / shader | agent-shader |
 | Intégration de sons, bus, spatialisation | agent-audio-import |
 | Audio réactif au gameplay | agent-audio-reactive |
+| Synthèse audio open source (SFX rétro, MIDI/SF2-SFZ, procédural) | agent-audio-procedural |
+| Interfaces, design system, icônes, HUD, accessibilité | agent-ux-ui |
+| Création 3D/2D dans Blender (modélisation, rigging, Grease Pencil) | agent-blender-2d3d |
 | Niveau, greybox, pacing | agent-level-greybox |
 | Tests, tickets | agent-qa-report |
 | Relecture avant merge | agent-reviewer |

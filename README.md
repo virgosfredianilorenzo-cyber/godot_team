@@ -9,6 +9,8 @@ de développement de jeu vidéo : gameplay, 3D, sound design, level design et QA
 Chaque tâche métier est couverte par un **agent** défini ici comme un simple **contrat textuel** :
 un prompt système + un protocole d'échange en JSON. Un **orchestrateur** découpe les demandes,
 route les sous-tâches vers les bons agents et fait valider chaque livrable par une CI non-LLM.
+Le pipeline créatif est 100 % open source : Blender, Krita, Inkscape, Penpot, Audacity,
+et une stack audio libre (sfizz, TinySoundFont, SoLoud, miniaudio, Pure Data/hvcc, Faust).
 
 ### Pourquoi cette architecture ?
 
@@ -30,6 +32,7 @@ docs/
   roles.md            Rôles et tâches de l'équipe (référence métier)
   protocole.md        Protocole d'échange orchestrateur <-> agent (JSON)
   conventions.md      Conventions de code et de projet Godot lues par tous les agents
+  outillage-open-source.md   Stack open source par métier (licences incluses)
 agents/
   agent-architecture.md
   agent-gameplay-system.md
@@ -38,7 +41,10 @@ agents/
   agent-shader.md
   agent-audio-import.md
   agent-audio-reactive.md
+  agent-audio-procedural.md   Synthèse open source (sfizz, TinySoundFont, hvcc, Faust, SoLoud...)
   agent-level-greybox.md
+  agent-ux-ui.md              UX/UI et 2D (Penpot, Krita, Inkscape)
+  agent-blender-2d3d.md       Pipeline Blender 3D et 2D (Grease Pencil, scripts bpy)
   agent-qa-report.md
   agent-reviewer.md
 orchestrator/
