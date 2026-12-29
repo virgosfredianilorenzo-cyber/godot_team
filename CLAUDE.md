@@ -7,3 +7,4 @@ Réponses et documents en français.
 - **Demande sur l'équipe elle-même** (modifier un agent, une règle, la documentation) : travailler
   directement dans ce dépôt. Pour ajouter ou renommer un agent, mettre à jour ensemble agents/,
   orchestrator/ORCHESTRATOR.md, docs/roles.md et README.md.
+  Les tâches s'écrivent dans agents/ ; lancer ensuite `python3 tools/generer_taches.py`.

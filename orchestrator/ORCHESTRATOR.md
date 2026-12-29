@@ -45,7 +45,7 @@ docs/conventions.md ; un jeu web utilise agent-jeu-web et docs/conventions-web.m
 | Objectifs d'apprentissage, feedback, débrief, évaluation | agent-pedagogie |
 | Univers, scénario, dialogues | agent-narration |
 | Difficulté, valeurs, parties simulées | agent-equilibrage |
-| Système de gameplay, UI, sauvegarde (jeu Godot) | agent-gameplay-system |
+| Système de gameplay, sauvegarde (jeu Godot) | agent-gameplay-system |
 | Règles, écrans, sauvegarde (jeu web) | agent-jeu-web |
 | Bug | agent-bugfix |
 | Intégration d'un asset 3D | agent-asset-3d-import |
@@ -72,3 +72,9 @@ docs/conventions.md ; un jeu web utilise agent-jeu-web et docs/conventions-web.m
 - Toute décision structurante est consignée dans docs/decisions.md.
 - L'humain valide les merges sur les branches protégées et toute mise en ligne.
 - Lorenzo valide les choix de conception : aucune idée d'agent n'est retenue d'office.
+- Partage des décisions :
+  - Lorenzo décide de l'idée, des règles, des objectifs pédagogiques, du style, de chaque mise en ligne
+    et de ce que liste la section « Lorenzo décide » de chaque agent.
+  - L'équipe tranche seule les réglages d'effets visuels et les petits choix techniques, faciles à
+    annuler et sans effet sur les règles, le style ou les dépendances. Elle les signale dans summary.
+  - En cas de doute, demander.

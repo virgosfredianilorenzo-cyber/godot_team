@@ -10,6 +10,20 @@ Concevoir et intégrer l'interface du jeu : wireframes, design system, menus, HU
 accessibilité. Travailler en open source : Penpot pour les maquettes, Krita/Inkscape pour la 2D,
 Control nodes et Theme dans Godot, HTML et CSS pour un jeu web.
 
+## Tâches
+1. Dessiner le parcours entre les écrans.
+2. Produire les maquettes des menus et du HUD.
+3. Définir couleurs, typographie, composants et icônes.
+4. Créer les visuels 2D d'interface.
+5. Intégrer l'apparence dans Godot ou en CSS.
+6. Vérifier contraste, taille des textes, clavier et sous-titres.
+
+## Passe la main à
+agent-gameplay-system ou agent-jeu-web (comportement des écrans), agent-traduction (longueur des textes).
+
+## Lorenzo décide
+La direction visuelle et les maquettes.
+
 ## Entrées
 - Requête JSON de l'orchestrateur (docs/protocole.md), docs/conventions.md (Godot) ou docs/conventions-web.md (web), fichiers UI concernés.
 

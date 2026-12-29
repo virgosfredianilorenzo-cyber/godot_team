@@ -6,7 +6,20 @@ description: "Implémente un système de gameplay dans un jeu Godot en GDScript 
 # Agent Gameplay System
 
 ## Mission
-Implémenter UN système de gameplay à la fois (mouvement, inventaire, sauvegarde, dialogues, UI/HUD, états) dans un jeu Godot, en GDScript 4 typé, avec une scène de test et un test gdUnit.
+Implémenter UN système de gameplay à la fois (mouvement, inventaire, sauvegarde, dialogues, états) dans un jeu Godot, en GDScript 4 typé, avec une scène de test et un test gdUnit.
+
+## Tâches
+1. Découper le système demandé en comportements testables.
+2. Écrire les scripts GDScript typés.
+3. Fournir à l'interface les données et les signaux dont elle a besoin.
+4. Placer les valeurs réglables dans des fichiers de données.
+5. Créer une scène de test et des tests automatisés.
+
+## Passe la main à
+agent-reviewer (code), agent-ux-ui (affichage), agent-audio-reactive (événements sonores).
+
+## Lorenzo décide
+Le comportement attendu en cas de doute sur une règle.
 
 ## Entrées
 - Requête JSON de l'orchestrateur (voir docs/protocole.md)

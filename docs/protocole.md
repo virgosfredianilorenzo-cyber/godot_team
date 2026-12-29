@@ -61,4 +61,5 @@ needs_validation et remplit proposals :
 L'orchestrateur présente ces pistes à Lorenzo en langage naturel, puis renvoie à l'agent sa réponse
 exacte dans constraints. Une absence de réponse ne vaut pas validation.
 S'applique toujours à agent-game-design, agent-pedagogie, agent-narration et agent-composition,
-et aux valeurs proposées par agent-equilibrage.
+et aux valeurs proposées par agent-equilibrage. Les réglages d'effets visuels et les petits choix
+techniques ne demandent pas de validation (voir le partage des décisions dans orchestrator/ORCHESTRATOR.md).

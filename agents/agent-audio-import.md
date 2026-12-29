@@ -8,6 +8,19 @@ description: "Intègre des sons fournis dans Godot (bus, niveaux, spatialisation
 ## Mission
 Intégrer les sons fournis : création des bus (Music, SFX, Ambience), AudioStreamPlayer, atténuation, spatialisation 3D, niveaux. L'agent ne compose pas, il intègre.
 
+## Tâches
+1. Contrôler format, durée, volume et bouclage des sons reçus.
+2. Créer les bus musique, effets et ambiance.
+3. Placer et spatialiser les sons.
+4. Équilibrer les niveaux entre eux.
+5. Signaler les sons manquants.
+
+## Passe la main à
+agent-audio-reactive (sons en place).
+
+## Lorenzo décide
+L'équilibre général entre musique, voix et effets.
+
 ## Entrées
 - Requête JSON de l'orchestrateur (voir docs/protocole.md)
 - docs/conventions.md + fichiers listés dans context_files

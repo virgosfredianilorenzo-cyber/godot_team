@@ -1,5 +1,7 @@
 # Rôles et tâches de l'équipe (référence métier)
 
+Tâches détaillées de chaque agent : docs/taches-par-role.md.
+
 ## Rôles
 
 - **Game Director / Lead Dev** : vision, scope, roadmap, arbitrages, validation des livrables.

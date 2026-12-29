@@ -34,6 +34,7 @@ et une stack audio libre (sfizz, TinySoundFont, SoLoud, miniaudio, Pure Data/hvc
 ```
 docs/
   roles.md            Rôles et tâches de l'équipe (référence métier)
+  taches-par-role.md  Tâches détaillées des 22 agents (généré depuis agents/)
   protocole.md        Protocole d'échange orchestrateur <-> agent (JSON)
   fiche-projet.md     Modèle à remplir au démarrage de chaque jeu
   conventions.md      Conventions des jeux Godot
