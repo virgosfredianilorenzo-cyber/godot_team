@@ -1,0 +1,25 @@
+# Conventions projet Godot (lues par tous les agents)
+
+## Projet
+- Moteur : Godot 4.x, langage principal GDScript 4 typé.
+- Dépôt Git, LFS recommandé pour les assets binaires (.glb, .ogg, .wav, .png > 256px).
+
+## Arborescence
+```
+scenes/       scènes .tscn (une scène par feature quand possible)
+scripts/      scripts .gd, même arborescence que scenes/
+assets/       3D (glTF), audio (.ogg musique, .wav SFX courts), textures
+autoload/     singletons (Game, SaveManager, AudioManager, EventBus)
+tests/        tests gdUnit4
+docs/         GDD, conventions, journal des décisions
+```
+
+## Code
+- snake_case pour fichiers, PascalCase pour classes, typage systématique (-> void, : int).
+- Communication par signaux via un autoload EventBus, pas de get_node() en dur dans les scènes.
+- gdformat avant chaque commit.
+- Audio : tout son passe par AudioManager et les bus (Music, SFX, Ambience). Jamais d'AudioStreamPlayer libre.
+- 3D : import glTF, collisions dans une couche dédiée, LOD au-delà de 500 polygones.
+
+## Journal des décisions
+Toute décision d'architecture est ajoutée à docs/decisions.md (date, décision, raison).

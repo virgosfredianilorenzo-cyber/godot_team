@@ -1,0 +1,11 @@
+# Godot 4+
+.godot/
+*.translation
+
+# System
+.DS_Store
+Thumbs.db
+
+# Python (orchestrateur)
+__pycache__/
+.venv/
