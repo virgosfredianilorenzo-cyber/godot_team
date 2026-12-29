@@ -24,11 +24,12 @@ Tout échange passe par deux messages JSON. Aucun agent ne dépend d'un modèle 
 ```json
 {
   "task_id": "t-2027-001",
-  "status": "done | blocked | needs_input",
+  "status": "done | blocked | needs_input | needs_validation",
   "deliverables": ["scripts/save/save_manager.gd", "tests/save_test.gd"],
   "files_modified": ["scripts/save/save_manager.gd", "project.godot"],
   "summary": "Sauvegarde JSON en autoload, slot unique, test gdUnit fourni.",
   "questions": [],
+  "proposals": [],
   "risks": ["La sauvegarde ne couvre pas encore les ennemis."]
 }
 ```
@@ -40,3 +41,24 @@ Tout échange passe par deux messages JSON. Aucun agent ne dépend d'un modèle 
    et lance le vérificateur (validators/).
 3. En cas d'échec de validation, l'orchestrateur renvoie à l'agent le message d'erreur exact.
 4. Les fichiers de contexte sont toujours minimaux : conventions + fichiers concernés seulement.
+
+## Co-création et validation
+
+Un agent ne parle pas directement à Lorenzo. S'il a des pistes à faire valider, il répond
+needs_validation et remplit proposals :
+
+```json
+{
+  "id": "p1",
+  "origin": "lorenzo | agent",
+  "idea": "Le joueur choisit son camp à chaque manche",
+  "effect": "Fait comprendre les deux points de vue",
+  "cost": "faible | moyen | élevé",
+  "recommended": true
+}
+```
+
+L'orchestrateur présente ces pistes à Lorenzo en langage naturel, puis renvoie à l'agent sa réponse
+exacte dans constraints. Une absence de réponse ne vaut pas validation.
+S'applique toujours à agent-game-design, agent-pedagogie, agent-narration et agent-composition,
+et aux valeurs proposées par agent-equilibrage.

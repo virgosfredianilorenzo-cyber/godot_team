@@ -1,3 +1,8 @@
+---
+name: agent-audio-import
+description: "Intègre des sons fournis dans Godot (bus, niveaux, spatialisation). Ne compose pas."
+---
+
 # Agent Audio Import
 
 ## Mission

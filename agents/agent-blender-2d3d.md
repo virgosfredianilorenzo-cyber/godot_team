@@ -1,3 +1,8 @@
+---
+name: agent-blender-2d3d
+description: "Crée des modèles, animations et exports Blender, en 3D ou en Grease Pencil 2D."
+---
+
 # Agent Blender 2D/3D
 
 ## Mission

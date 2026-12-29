@@ -1,3 +1,8 @@
+---
+name: agent-shader
+description: "Écrit des shaders Godot 4 avec material d'exemple et scène de démo."
+---
+
 # Agent Shader
 
 ## Mission

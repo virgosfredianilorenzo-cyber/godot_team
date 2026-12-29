@@ -1,7 +1,10 @@
-# Conventions projet Godot (lues par tous les agents)
+# Conventions projet Godot (lues par les agents sur un jeu Godot)
+
+Pour un jeu web, voir docs/conventions-web.md.
 
 ## Projet
 - Moteur : Godot 4.x, langage principal GDScript 4 typé.
+- 2D et 3D. C# seulement pour un jeu sans version web.
 - Dépôt Git, LFS recommandé pour les assets binaires (.glb, .ogg, .wav, .png > 256px).
 
 ## Arborescence

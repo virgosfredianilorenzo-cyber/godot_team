@@ -1,3 +1,8 @@
+---
+name: agent-asset-3d-import
+description: "Intègre un asset 3D fourni dans Godot (matériaux, collisions, LOD, éclairage). Ne modélise pas."
+---
+
 # Agent Asset 3D / Import
 
 ## Mission

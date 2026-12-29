@@ -1,3 +1,8 @@
+---
+name: agent-audio-reactive
+description: "Relie les événements du jeu à l'audio (couches musicales, transitions, ducking)."
+---
+
 # Agent Audio Réactif
 
 ## Mission

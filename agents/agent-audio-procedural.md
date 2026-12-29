@@ -1,3 +1,8 @@
+---
+name: agent-audio-procedural
+description: "Génère des sons par synthèse open source (SFX rétro, MIDI, procédural)."
+---
+
 # Agent Audio Procédural (open source)
 
 ## Mission

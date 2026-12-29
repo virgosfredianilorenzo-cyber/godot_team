@@ -1,16 +1,17 @@
 # godot_team
 
-**Écosystème d'agents métiers pour le développement d'un jeu vidéo avec le moteur Godot.**
+**Équipe d'agents pour concevoir, développer et publier des jeux ludiques ou pédagogiques, en 2D ou en 3D, avec Godot ou pour le web.**
 
 ## De quoi s'agit-il ?
 
 Ce dépôt contient un **système multi-agents** conçu pour assister (ou simuler) une petite équipe
-de développement de jeu vidéo : gameplay, 3D, sound design, level design et QA.
+de développement de jeu vidéo : game design, pédagogie, narration, gameplay, 3D, sound design,
+level design, équilibrage, QA et publication.
 Chaque tâche métier est couverte par un **agent** défini ici comme un simple **contrat textuel** :
 un prompt système + un protocole d'échange en JSON. Un **orchestrateur** découpe les demandes,
 route les sous-tâches vers les bons agents et fait valider chaque livrable par une CI non-LLM.
 Traduction FR -> EN/ES prise en charge par agent-traduction (jeu + documentation).
-Le pipeline créatif est 100 % open source : Blender, Krita, Inkscape, Penpot, Audacity,
+Le pipeline créatif est open source, à l'exception de Reaper, choisi pour la musique : Blender, Krita, Inkscape, Penpot, Audacity,
 et une stack audio libre (sfizz, TinySoundFont, SoLoud, miniaudio, Pure Data/hvcc, Faust).
 
 ### Pourquoi cette architecture ?
@@ -22,7 +23,9 @@ et une stack audio libre (sfizz, TinySoundFont, SoLoud, miniaudio, Pure Data/hvc
   (scènes Godot, scripts .gd, assets, docs). La mémoire du projet vit ici, pas dans un chat.
   Elle survit donc au changement de modèle.
 - **Le modèle peut se tromper, la CI non** : chaque livrable passe un vérificateur mécanique
-  (godot --headless --check-only, gdformat, gdunit) avant d'être accepté.
+  (Godot, gdformat et gdUnit, ou Node pour le web) avant d'être accepté.
+- **Co-création** : pour le game design, la pédagogie, la narration et la musique, Lorenzo et les agents
+  proposent ; seul Lorenzo valide.
 - **Humain dans la boucle** : l'orchestrateur résume les changements et demande validation
   avant merge sur les branches sensibles (gameplay, audio).
 
@@ -32,29 +35,41 @@ et une stack audio libre (sfizz, TinySoundFont, SoLoud, miniaudio, Pure Data/hvc
 docs/
   roles.md            Rôles et tâches de l'équipe (référence métier)
   protocole.md        Protocole d'échange orchestrateur <-> agent (JSON)
-  conventions.md      Conventions de code et de projet Godot lues par tous les agents
+  fiche-projet.md     Modèle à remplir au démarrage de chaque jeu
+  conventions.md      Conventions des jeux Godot
+  conventions-web.md  Conventions des jeux web
+  decisions.md        Décisions sur l'équipe
   outillage-open-source.md   Stack open source par métier (licences incluses)
 agents/
+  agent-game-design.md        Boucle de jeu, règles, GDD (co-création)
+  agent-pedagogie.md          Objectifs, feedback, débrief, évaluation (co-création)
+  agent-narration.md          Univers, scénarios, dialogues
+  agent-equilibrage.md        Difficulté mesurée par parties simulées
   agent-architecture.md
-  agent-gameplay-system.md
+  agent-gameplay-system.md    Systèmes de jeu Godot
+  agent-jeu-web.md            Jeux HTML/JavaScript
   agent-bugfix.md
   agent-asset-3d-import.md
   agent-shader.md
+  agent-composition.md        Aide à la composition (Lorenzo compose)
   agent-audio-import.md
   agent-audio-reactive.md
   agent-audio-procedural.md   Synthèse open source (sfizz, TinySoundFont, hvcc, Faust, SoLoud...)
-  agent-level-greybox.md
+  agent-level-greybox.md      Niveaux provisoires 2D et 3D
   agent-ux-ui.md              UX/UI et 2D (Penpot, Krita, Inkscape)
   agent-blender-2d3d.md       Pipeline Blender 3D et 2D (Grease Pencil, scripts bpy)
   agent-qa-report.md
   agent-traduction.md         Localisation FR -> EN/ES du jeu et de la doc
-  agent-reviewer.md
+  agent-reviewer.md           Relecture du code
+  agent-experience-joueur.md  Compréhension et divertissement
+  agent-publication.md        Linux, Windows, web, Android, SCORM/xAPI
 orchestrator/
   ORCHESTRATOR.md     Prompt système de l'orchestrateur (routing, décomposition, validation)
   adapters.md         Adaptateurs minces par modèle (Vibe, Claude, Gemini, GPT)
 validators/
   run_checks.md       Vérifications mécaniques à brancher en CI
-.gitignore            Godot
+CLAUDE.md             Point d'entrée pour Claude Code
+.claude/agents        Lien vers agents/
 ```
 
 ## Démarrage rapide
@@ -67,10 +82,20 @@ validators/
 4. Chaque agent se charge dans une nouvelle conversation/instance avec son prompt système
    et les fichiers de contexte indiqués par l'orchestrateur.
 
+### Avec Claude Code
+
+Depuis ce dossier, ouvrir Claude Code en lui donnant accès au dossier du jeu :
+
+```bash
+claude --add-dir ../mon-jeu
+```
+
+Puis décrire le jeu voulu : l'orchestrateur commence par la fiche projet.
+
 ## Roadmap
 
 - [x] Définition des rôles et du protocole
-- [x] Prompts système des 10 agents
+- [x] Prompts système des 22 agents
 - [x] Orchestrateur (version prompt)
 - [ ] Script d'orchestrateur automatique (appels API)
 - [ ] CI complète (godot --headless, gdformat, gdunit)

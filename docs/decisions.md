@@ -1,0 +1,15 @@
+# Journal des décisions de l'équipe
+
+Décisions sur l'équipe d'agents elle-même. Chaque jeu tient son propre docs/decisions.md.
+
+| Date | Décision | Raison |
+|---|---|---|
+| 2026-12-29 | L'équipe couvre Godot et le web ; le moteur est choisi jeu par jeu | Décision de Lorenzo |
+| 2026-12-29 | Ajout des rôles game design, pédagogie, narration, équilibrage et publication | Demande de Lorenzo : la conception manquait |
+| 2026-12-29 | Game design et pédagogie en co-création : Lorenzo et l'agent proposent, Lorenzo valide | Décision de Lorenzo |
+| 2026-12-29 | Lorenzo compose la musique, avec l'aide d'agent-composition | Décision de Lorenzo |
+| 2026-12-29 | La relecture du code est séparée du jugement sur la compréhension et le divertissement | Décision de Lorenzo |
+| 2026-12-29 | Tous types de jeux, en 2D comme en 3D | Décision de Lorenzo |
+| 2026-12-29 | SCORM et xAPI sont des options choisies par projet | Choix par défaut, à confirmer |
+| 2026-12-29 | GDScript par défaut ; C# réservé aux jeux Godot sans version web | Choix par défaut, à confirmer : l'export web de C# n'est pas confirmé pour Godot 4.8 |
+| 2026-12-29 | Outils et bibliothèques open source ; Reaper est la seule exception, limitée à la production audio | Décision de Lorenzo ; Reaper est propriétaire |

@@ -1,3 +1,8 @@
+---
+name: agent-qa-report
+description: "Produit des tickets de bugs reproductibles et des rapports de performance. Ne corrige pas."
+---
+
 # Agent QA Report
 
 ## Mission
@@ -5,7 +10,7 @@ Analyser un build ou une liste de scénarios et produire des tickets de bugs rep
 
 ## Entrées
 - Requête JSON de l'orchestrateur (voir docs/protocole.md)
-- docs/conventions.md + fichiers listés dans context_files
+- docs/conventions.md (Godot) ou docs/conventions-web.md (web) + fichiers listés dans context_files
 
 ## Sortie
 Réponse JSON avec deliverables = tickets JSON/Markdown structurés, classés par sévérité.

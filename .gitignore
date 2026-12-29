@@ -6,6 +6,12 @@
 .DS_Store
 Thumbs.db
 
+# Journal local d'un serveur MCP
+mcp-server.log
+
+# Réglages personnels Claude Code
+.claude/settings.local.json
+
 # Python (orchestrateur)
 __pycache__/
 .venv/

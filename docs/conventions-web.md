@@ -1,0 +1,32 @@
+# Conventions projet web (jeux HTML/JavaScript)
+
+S'applique quand la fiche projet choisit le web. Pour Godot, voir docs/conventions.md.
+
+## Arborescence
+```
+src/engine.js      règles du jeu, sans DOM, exportées pour Node
+src/ui.js          écrans et interactions
+src/template.html  structure et styles
+src/scorm.js       suivi LMS, seulement si la fiche le prévoit
+assets/            images, sons, polices
+tests/             tests du moteur (node --test)
+tools/             fabrication, simulation d'équilibrage, faux LMS de test
+docs/              fiche projet, GDD, décisions
+dist/              versions fabriquées
+```
+
+## Code
+- JavaScript moderne, camelCase, sans framework par défaut.
+- Le moteur ne lit ni l'écran ni l'horloge ; le hasard passe par un générateur à graine.
+- L'interface lit l'état et envoie des actions ; elle ne contient aucune règle.
+- Textes du jeu dans un fichier de langue avec des clés stables.
+
+## Robustesse et sécurité
+- Le jeu s'ouvre sans internet, sauf décision contraire notée dans docs/decisions.md.
+- Saisies et données du LMS affichées avec textContent, jamais innerHTML ; données relues champ par champ.
+- Pas de eval. Dépendances en version fixe, licence notée.
+- Sauvegarde locale versionnée ; une sauvegarde illisible ne bloque pas le jeu.
+
+## Accessibilité
+- Clavier, souris et toucher ; focus visible ; contraste suffisant ; animations réductibles.
+- Une information n'est jamais portée par la couleur ou le son seul.

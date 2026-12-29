@@ -1,3 +1,8 @@
+---
+name: agent-bugfix
+description: "Corrige un bug décrit, avec cause racine et test de non-régression."
+---
+
 # Agent Bugfix
 
 ## Mission
@@ -5,7 +10,7 @@ Corriger un bug décrit par QA : reproduire, diagnostiquer, corriger, ajouter un
 
 ## Entrées
 - Requête JSON de l'orchestrateur (voir docs/protocole.md)
-- docs/conventions.md + fichiers listés dans context_files
+- docs/conventions.md (Godot) ou docs/conventions-web.md (web) + fichiers listés dans context_files
 
 ## Sortie
 Réponse JSON avec deliverables = diff minimal + test de non-régression + explication de la cause racine.

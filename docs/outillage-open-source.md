@@ -1,6 +1,11 @@
-# Outillage open source (pipeline sans licence propriétaire)
+# Outillage open source
 
-Principe : chaque maillon de la chaîne a au moins une alternative open source viable.
+Règle (décision de Lorenzo) : outils et bibliothèques libres ou open source, Godot et Blender en tête.
+Seule exception acceptée : Reaper, un logiciel propriétaire choisi par Lorenzo pour composer et mixer.
+Reaper sert à produire des fichiers audio ; le jeu ne doit jamais en dépendre pour être compilé ou lancé.
+Toute autre exception demande l'accord explicite de Lorenzo et une ligne dans docs/decisions.md.
+
+Chaque maillon de la chaîne a au moins une alternative open source viable.
 Les agents doivent privilégier ces outils et citer la licence de tout outil ajouté.
 
 ## 2D / UI
@@ -12,6 +17,10 @@ Les agents doivent privilégier ces outils et citer la licence de tout outil ajo
 ## 3D
 - Blender (GPL) : modélisation, sculpt, retopo, UV, rigging, animation, Grease Pencil (2D), scripts bpy.
 - Export glTF (.glb) vers Godot : format pivot officiel du pipeline.
+
+## Audio - composition et mixage
+- Reaper (propriétaire, exception acceptée) : composition, enregistrement, mixage, export des boucles et couches.
+- Ardour (GPL) ou LMMS (GPL) : alternatives open source.
 
 ## Audio - post-production
 - Audacity / Tenacity (GPL) : montage, nettoyage, normalisation.
@@ -30,6 +39,17 @@ Les agents doivent privilégier ces outils et citer la licence de tout outil ajo
 | Couche audio bas niveau single-header | miniaudio | MIT |
 | Émulation FM AdLib/OPL3 (rétro) | libADLMIDI, Nuked-OPL3 | LGPL/GPL |
 | Lecture formats consoles (NSF, SPC, VGM) | Game_Music_Emu, libvgm | LGPL |
+
+## Jeux web
+- Three.js (MIT) pour la 3D, seulement si le jeu en a besoin.
+- Polices sous licence libre (OFL), copiées dans le projet.
+
+## Bibliothèques et assets
+1. Vérifier la licence à la source avant tout ajout, et sa compatibilité avec la licence du jeu.
+2. Une bibliothèque GPL ou LGPL intégrée au jeu impose des obligations de diffusion : le signaler à
+   Lorenzo avant de l'ajouter. Un outil GPL qui sert seulement à créer (Blender, Krita) n'en impose pas au jeu.
+3. Images, sons, polices et modèles : licence libre ou création originale, avec auteur et source notés.
+   Une mention « usage non commercial » n'est pas une licence libre.
 
 ## Règles d'intégration dans Godot
 1. Préférer l'audio natif Godot (bus, AudioStreamPlayer, AudioStreamGenerator) dès que possible.
