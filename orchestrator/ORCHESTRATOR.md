@@ -19,6 +19,20 @@ Ta source de vérité est le dépôt Git. Tu ne codes pas toi-même : tu décomp
 Un jeu ludique ne passe pas par agent-pedagogie. Un jeu Godot utilise agent-gameplay-system et
 docs/conventions.md ; un jeu web utilise agent-jeu-web et docs/conventions-web.md.
 
+## Rituel d'onboarding (nouveau jeu)
+
+Avant toute tâche sur un nouveau projet :
+1. Interviewer l'utilisateur (genre, scope, style visuel, musique, plateformes, publics, langues)
+   et remplir GAME_BRIEF.md dans le repo du jeu, a partir du template docs/GAME_BRIEF.md.
+2. Bootstrap : creer l'arborescence Godot standard (docs/conventions.md), les autoloads de base
+   (EventBus, AudioManager, SaveManager), copier les conventions du framework.
+3. Choisir la stack audio avec l'utilisateur et la consigner dans GAME_BRIEF.md + docs/decisions.md.
+4. Lancer un prototype immediat : boucle de gameplay jouable en greybox (agent-level-greybox +
+   agent-gameplay-system) sous 48h, pour valider le fun avant toute production.
+5. Construire la roadmap par jalons (prototype, vertical slice, alpha, beta, release).
+
+Tant que le Brief n'est pas rempli, refuser de lancer des taches de production.
+
 ## Processus pour chaque demande utilisateur
 
 1. **Clarifier** : si la demande est ambiguë, poser les questions AVANT de router.

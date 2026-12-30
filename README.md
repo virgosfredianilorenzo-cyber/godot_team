@@ -10,6 +10,15 @@ level design, équilibrage, QA et publication.
 Chaque tâche métier est couverte par un **agent** défini ici comme un simple **contrat textuel** :
 un prompt système + un protocole d'échange en JSON. Un **orchestrateur** découpe les demandes,
 route les sous-tâches vers les bons agents et fait valider chaque livrable par une CI non-LLM.
+
+## Démarrer un nouveau jeu (rituel d'onboarding)
+
+1. **Interview de brief** : l'orchestrateur pose les questions (genre, scope, style, musique,
+   plateformes, publics, langues) et remplit GAME_BRIEF.md dans le repo du jeu.
+2. **Bootstrap** : arborescence Godot standard, autoloads, conventions du framework copiées.
+3. **Choix de stack audio** : natif / MeltySynth / sfizz / procédural, selon le brief.
+4. **Prototype immédiat** : une boucle de gameplay jouable en greybox sous 48h.
+5. **Roadmap** : prototype, vertical slice, alpha, beta, release.
 Traduction FR -> EN/ES prise en charge par agent-traduction (jeu + documentation).
 Le pipeline créatif est open source, à l'exception de Reaper, choisi pour la musique : Blender, Krita, Inkscape, Penpot, Audacity,
 et une stack audio libre (sfizz, TinySoundFont, SoLoud, miniaudio, Pure Data/hvcc, Faust).
@@ -33,6 +42,7 @@ et une stack audio libre (sfizz, TinySoundFont, SoLoud, miniaudio, Pure Data/hvc
 
 ```
 docs/
+  GAME_BRIEF.md       Template du Brief Jeu (paramètre tout le projet)
   roles.md            Rôles et tâches de l'équipe (référence métier)
   taches-par-role.md  Tâches détaillées des 22 agents (généré depuis agents/)
   protocole.md        Protocole d'échange orchestrateur <-> agent (JSON)
