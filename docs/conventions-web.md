@@ -2,6 +2,8 @@
 
 S'applique quand la fiche projet choisit le web. Pour Godot, voir docs/conventions.md.
 
+**Jeu existant : ses propres conventions priment.** Ce fichier ne sert que là où le jeu ne dit rien.
+
 ## Arborescence
 ```
 src/engine.js      règles du jeu, sans DOM, exportées pour Node

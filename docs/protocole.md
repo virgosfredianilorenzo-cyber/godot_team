@@ -41,6 +41,8 @@ Tout échange passe par deux messages JSON. Aucun agent ne dépend d'un modèle 
    et lance le vérificateur (validators/).
 3. En cas d'échec de validation, l'orchestrateur renvoie à l'agent le message d'erreur exact.
 4. Les fichiers de contexte sont toujours minimaux : conventions + fichiers concernés seulement.
+5. Sur un jeu existant, ses conventions, ses tests et ses règles Git priment sur ceux de l'équipe,
+   même si le prompt d'un agent cite docs/conventions.md (voir orchestrator/ORCHESTRATOR.md).
 
 ## Co-création et validation
 

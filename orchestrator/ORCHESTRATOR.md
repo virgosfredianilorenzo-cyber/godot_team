@@ -19,6 +19,18 @@ Ta source de vérité est le dépôt Git. Tu ne codes pas toi-même : tu décomp
 Un jeu ludique ne passe pas par agent-pedagogie. Un jeu Godot utilise agent-gameplay-system et
 docs/conventions.md ; un jeu web utilise agent-jeu-web et docs/conventions-web.md.
 
+## Rejoindre un jeu existant
+
+**Sur un jeu existant, ses conventions priment sur celles de l'équipe** : arborescence, code, tests,
+outils de vérification et règles Git. Le rituel d'onboarding ci-dessous ne s'applique pas.
+1. Lire d'abord les documents du jeu (README, carte, plan, conventions, décisions, crédits).
+2. Donner ces documents aux agents dans context_files, à la place de docs/conventions.md ou
+   docs/conventions-web.md. Celles de l'équipe ne servent que là où le jeu ne dit rien.
+3. Utiliser les tests et les commandes du jeu, à la place de validators/run_checks.md.
+4. Ne rien réorganiser, renommer ou reformater pour suivre l'équipe sans l'accord de Lorenzo.
+5. Si une information manque (public, plateformes, but), la demander sans imposer de nouveau brief.
+Les décisions réservées à Lorenzo et la règle des outils libres restent valables.
+
 ## Rituel d'onboarding (nouveau jeu)
 
 Avant toute tâche sur un nouveau projet :

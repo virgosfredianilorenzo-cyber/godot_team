@@ -15,3 +15,4 @@ Décisions sur l'équipe d'agents elle-même. Chaque jeu tient son propre docs/d
 | 2026-12-29 | Outils et bibliothèques open source ; Reaper est la seule exception, limitée à la production audio | Décision de Lorenzo ; Reaper est propriétaire |
 | 2026-12-29 | Tâches détaillées pour les 22 rôles, écrites dans agents/ | Demande de Lorenzo |
 | 2026-12-29 | L'équipe tranche seule les réglages d'effets visuels et les petits choix techniques ; Lorenzo garde le reste | Partage proposé, accepté par Lorenzo |
+| 2026-12-31 | Sur un jeu existant, ses conventions priment sur celles de l'équipe | Accord de Lorenzo ; premier cas : Cindermoon |

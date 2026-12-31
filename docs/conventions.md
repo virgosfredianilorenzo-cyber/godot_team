@@ -2,6 +2,8 @@
 
 Pour un jeu web, voir docs/conventions-web.md.
 
+**Jeu existant : ses propres conventions priment.** Ce fichier ne sert que là où le jeu ne dit rien.
+
 ## Projet
 - Moteur : Godot 4.x, langage principal GDScript 4 typé.
 - 2D et 3D. C# seulement pour un jeu sans version web.
