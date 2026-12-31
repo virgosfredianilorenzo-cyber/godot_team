@@ -26,6 +26,11 @@ dist/              versions fabriquées
 - Si le jeu doit s'ouvrir d'un double-clic : scripts classiques, car un navigateur refuse les modules lus depuis
   un fichier. Le moteur s'exporte pour Node si `module` existe, et tools/ assemble un seul fichier dans dist/.
 
+## Son
+- Web Audio, lancé après un clic ; un bouton coupe le son et le jeu reste complet sans lui.
+- Musique en .ogg dont la boucle est contrôlée ; pas de MP3 pour une boucle (docs/methode-musique-son.md, partie 8).
+- Le moteur ne joue aucun son : l'interface lit l'état et choisit ce qui s'entend.
+
 ## Robustesse et sécurité
 - Le jeu s'ouvre sans internet, sauf décision contraire notée dans docs/decisions.md.
 - Saisies et données du LMS affichées avec textContent, jamais innerHTML ; données relues champ par champ.

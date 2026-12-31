@@ -51,9 +51,11 @@ docs/
   methode-conception.md   D'une idée ou d'un objectif d'apprentissage à des règles jouables
   methode-narration.md    Écrire une histoire et des dialogues qui respectent les règles
   modele-narration.md     Modèle de la bible et du tableau des textes
+  methode-musique-son.md  Composer avec Lorenzo, boucler, varier, exporter, mettre dans le jeu
+  modele-son.md       Modèle du plan de la musique et du son d'un jeu
   modele-gdd.md       Modèle du document de conception d'un jeu
   modele-pedagogie.md Modèle de la conception pédagogique d'un jeu
-  exemples/           Trois essais de la méthode, avec leur simulation
+  exemples/           Trois essais de conception avec leur simulation, couches musicales Godot et web
   methode-equilibrage.md  Mesurer et régler l'équilibre de tout type de jeu
   decisions.md        Décisions sur l'équipe
   outillage-open-source.md   Stack open source par métier (licences incluses)
@@ -69,9 +71,9 @@ agents/
   agent-asset-3d-import.md
   agent-shader.md
   agent-composition.md        Aide à la composition (Lorenzo compose)
-  agent-audio-import.md
-  agent-audio-reactive.md
-  agent-audio-procedural.md   Synthèse open source (sfizz, TinySoundFont, hvcc, Faust, SoLoud...)
+  agent-audio-procedural.md   Bruitages (enregistrement, synthèse open source, banques libres)
+  agent-audio-import.md       Contrôle et mise en place des fichiers son
+  agent-audio-reactive.md     Déclenchements et variations de la musique
   agent-level-greybox.md      Niveaux provisoires 2D et 3D
   agent-ux-ui.md              UX/UI et 2D (Penpot, Krita, Inkscape)
   agent-blender-2d3d.md       Pipeline Blender 3D et 2D (Grease Pencil, scripts bpy)
@@ -85,6 +87,8 @@ orchestrator/
   adapters.md         Adaptateurs minces par modèle (Vibe, Claude, Gemini, GPT)
 tools/
   bilan_equilibrage.py  Bilan des parties simulées ou jouées (avec ses tests)
+  esquisse_midi.py    Tablature et MIDI à partir d'une même esquisse
+  verifier_boucles.py Contrôle des boucles exportées (tests : test_musique.py)
   generer_taches.py   Régénère taches-par-role.md
 validators/
   run_checks.md       Vérifications mécaniques à brancher en CI

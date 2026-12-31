@@ -24,6 +24,7 @@ docs/         GDD, conventions, journal des décisions
 - Communication par signaux via un autoload EventBus, pas de get_node() en dur dans les scènes.
 - gdformat avant chaque commit.
 - Audio : tout son passe par AudioManager et les bus (Music, SFX, Ambience). Jamais d'AudioStreamPlayer libre.
+  Boucles contrôlées avant import (docs/methode-musique-son.md, partie 6).
 - 3D : import glTF, collisions dans une couche dédiée, LOD au-delà de 500 polygones.
 
 ## Journal des décisions

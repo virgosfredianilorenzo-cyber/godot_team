@@ -187,44 +187,45 @@ Fichier généré : modifier agents/ puis lancer `python3 tools/generer_taches.p
 3. Aider à développer et arranger les idées de Lorenzo.
 4. Structurer boucles, transitions et couches d'intensité.
 5. Préparer le plan du projet Reaper et la liste des exports.
+6. Dire à Lorenzo ce qu'il doit écouter lui-même.
 
-- **Livre** : brief musical, grilles, tablatures, MIDI d'esquisse si demandé, liste des boucles et couches à exporter pour agent-audio-import et agent-audio-reactive.
-- **Passe la main à** : agent-audio-import (exports), agent-audio-reactive (couches et transitions).
+- **Livre** : docs/son.md (brief, pistes, couches), esquisses JSON avec leur tablature et leur MIDI, liste des exports, liste d'écoute.
+- **Passe la main à** : agent-audio-import (exports de Lorenzo), agent-audio-reactive (couches et mélanges prévus).
 - **Lorenzo décide** : Toute la musique : c'est lui qui compose.
 
 ### Audio Procédural (open source)
 
-1. Lister les bruitages à créer à partir du jeu.
-2. Choisir la méthode : bruitage rétro, MIDI ou synthèse en temps réel.
+1. Lister les bruitages à créer à partir des règles et des écrans.
+2. Choisir la source : enregistrement, synthèse, banque libre.
 3. Générer plusieurs variantes de chaque son.
 4. Exporter des fichiers prêts à intégrer.
 5. Fournir les réglages pour les refaire et noter les licences.
 
-- **Livre** : sons générés (.wav/.ogg), patchs (.pd, .dsp), code GDExtension + script de build, configuration des bus, note de licence de chaque outil utilisé.
-- **Passe la main à** : agent-audio-import (Godot) ou agent-jeu-web (web).
+- **Livre** : sons (.wav/.ogg) avec leurs variantes, recettes ou patchs (.pd, .dsp), code GDExtension + script de build si besoin, licence de chaque son et de chaque outil dans docs/son.md.
+- **Passe la main à** : agent-audio-import (fichiers), agent-audio-reactive (son fabriqué en direct).
 - **Lorenzo décide** : La couleur sonore et les variantes retenues.
 
 ### Audio Import
 
-1. Contrôler format, durée, volume et bouclage des sons reçus.
-2. Créer les bus musique, effets et ambiance.
+1. Contrôler durée, raccord et volume avec tools/verifier_boucles.py.
+2. Convertir au format du jeu et créer les réglages de volume : musique, effets, ambiance.
 3. Placer et spatialiser les sons.
 4. Équilibrer les niveaux entre eux.
-5. Signaler les sons manquants.
+5. Noter la licence de chaque fichier et signaler les sons manquants.
 
-- **Livre** : configuration des bus + scènes/nodes audio + routage dans AudioManager.
+- **Livre** : fichiers convertis, résultat du contrôle, bus et AudioManager (Godot) ou module audio (web), licences dans docs/son.md.
 - **Passe la main à** : agent-audio-reactive (sons en place).
 - **Lorenzo décide** : L'équilibre général entre musique, voix et effets.
 
 ### Audio Réactif
 
-1. Lister les événements du jeu qui doivent s'entendre.
+1. Lister, à partir des règles du GDD, les événements qui doivent s'entendre.
 2. Associer chaque événement à un son ou à une couche musicale.
 3. Programmer transitions, fondus et baisses de volume.
 4. Éviter les répétitions et les sons superposés.
 5. Tester les passages calme, tension, victoire et défaite.
 
-- **Livre** : hooks EventBus + automatisations de bus + table de correspondance événement -> son.
+- **Livre** : table des événements dans docs/son.md, code des déclenchements et des transitions.
 - **Passe la main à** : agent-reviewer (code), agent-experience-joueur (effet ressenti).
 - **Lorenzo décide** : Les moments où la musique change.
 

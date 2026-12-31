@@ -21,7 +21,8 @@ Une seule entrée : docs/fiche-projet.md. Tant qu'elle n'est pas validée, ne la
 3. **Mise en place.** agent-architecture crée le projet selon le moteur :
    - Godot : docs/conventions.md, autoloads utiles, puis agent-gameplay-system ;
    - web : docs/conventions-web.md, puis agent-jeu-web.
-   Le son n'est mis en place que si la fiche en prévoit.
+   Le son n'est mis en place que si la fiche en prévoit ; il se décrit alors dans docs/son.md
+   (docs/methode-musique-son.md).
 4. **Prototype.** Construire la boucle, la faire juger par agent-experience-joueur, puis seulement produire.
 5. **Étapes.** Suivre celles de la fiche, en sautant celles qui n'ont pas de sens pour un petit jeu.
 
@@ -76,10 +77,10 @@ Les décisions réservées à Lorenzo et la règle des outils libres restent val
 | Bug | agent-bugfix |
 | Intégration d'un asset 3D | agent-asset-3d-import |
 | Effet visuel / shader | agent-shader |
-| Intégration de sons, bus, spatialisation | agent-audio-import |
-| Aide à la composition musicale | agent-composition |
-| Audio réactif au gameplay | agent-audio-reactive |
-| Synthèse audio open source (SFX rétro, MIDI/SF2-SFZ, procédural) | agent-audio-procedural |
+| Musique : brief, esquisses, plan Reaper (Lorenzo compose) | agent-composition |
+| Bruitages, son fabriqué par le code | agent-audio-procedural |
+| Contrôle et mise en place des fichiers son (Godot ou web) | agent-audio-import |
+| Ce qui déclenche un son ou fait varier la musique | agent-audio-reactive |
 | Interfaces, design system, icônes, HUD, accessibilité | agent-ux-ui |
 | Création 3D/2D dans Blender (modélisation, rigging, Grease Pencil) | agent-blender-2d3d |
 | Niveau 2D ou 3D, greybox, pacing | agent-level-greybox |

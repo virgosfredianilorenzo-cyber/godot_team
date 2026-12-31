@@ -21,11 +21,12 @@ Tâches détaillées de chaque agent : docs/taches-par-role.md.
 - **Blender Artist (3D & 2D)** : modélisation, sculpt, retopo, UV, PBR, rigging, animation,
   Grease Pencil pour la 2D, scripts bpy. *Décision : style visuel choisi jeu par jeu,
   le pipeline doit rester agnostique (glTF).*
-- **Sound Designer** : banques de sons, foley, bus audio, spatialisation 3D, post-production (Audacity).
-  *Décision : musique composée sur mesure (Reaper, Furnace).*
-- **Compositeur** : *Décision : Lorenzo compose, agent-composition l'assiste.*
-- **Agent Audio Procédural** : synthèse open source (sfizz, TinySoundFont, SoLoud, miniaudio,
-  Pure Data/hvcc, Faust) intégrée via GDExtension.
+- **Compositeur** : musique composée sur mesure dans Reaper (docs/methode-musique-son.md).
+  *Décision : Lorenzo compose, agent-composition l'assiste.*
+- **Sound Designer**, réparti entre trois agents :
+  - agent-audio-procedural crée les bruitages (enregistrement, synthèse, banques libres) ;
+  - agent-audio-import contrôle les fichiers et les met en place (formats, bus, spatialisation 3D, licences) ;
+  - agent-audio-reactive relie les règles du jeu aux sons et aux variations de la musique.
 - **UX/UI Designer** : design system, maquettes (Penpot), HUD, menus, icônes (Krita/Inkscape),
   intégration Control/Theme dans Godot. *Décision : exigence élevée - labels, contraste,
   tailles, remapping, sous-titres, réglages fins.*

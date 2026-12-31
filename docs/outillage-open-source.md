@@ -22,6 +22,14 @@ Les agents doivent privilégier ces outils et citer la licence de tout outil ajo
 - Reaper (propriétaire, exception acceptée) : composition, enregistrement, mixage, export des boucles et couches.
 - Ardour (GPL) ou LMMS (GPL) : alternatives open source.
 
+## Audio - instruments pour Reaper
+Lus par sfizz (BSD), utilisable comme plugin dans Reaper. Licences lues dans les dépôts le 2026-12-31.
+| Instrument | Licence des sons |
+|---|---|
+| Virtuosity Drums (batterie jazz) | CC0 |
+| Growlybass (basse) | CC0 |
+| jRhodes3d (piano électrique) | CC BY 4.0 pour redistribuer les sons ; CC0 pour la musique faite avec |
+
 ## Audio - post-production
 - Audacity / Tenacity (GPL) : montage, nettoyage, normalisation.
 
