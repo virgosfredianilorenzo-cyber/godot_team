@@ -49,6 +49,10 @@ docs/
   fiche-projet.md     Modèle à remplir au démarrage de chaque jeu
   conventions.md      Conventions des jeux Godot
   conventions-web.md  Conventions des jeux web
+  methode-conception.md   D'une idée ou d'un objectif d'apprentissage à des règles jouables
+  modele-gdd.md       Modèle du document de conception d'un jeu
+  modele-pedagogie.md Modèle de la conception pédagogique d'un jeu
+  exemples/           Trois essais de la méthode, avec leur simulation
   methode-equilibrage.md  Mesurer et régler l'équilibre de tout type de jeu
   decisions.md        Décisions sur l'équipe
   outillage-open-source.md   Stack open source par métier (licences incluses)

@@ -6,28 +6,32 @@ Fichier généré : modifier agents/ puis lancer `python3 tools/generer_taches.p
 
 ### Game Design
 
-1. Reformuler l'idée de départ en une intention claire et une boucle de jeu.
-2. Proposer 2 ou 3 variantes avec leur effet sur le joueur et leur coût.
-3. Écrire les règles, les actions du joueur, la victoire et la défaite.
+1. Reformuler l'idée de départ : ressenti visé, comportement attendu, décision centrale.
+2. Proposer 2 ou 3 pistes qui reposent sur des décisions différentes, avec effet, coût et risque.
+3. Écrire des règles numérotées, avec leurs cas limites, et les valeurs à part.
 4. Découper la progression : début, montée en difficulté, fin.
-5. Définir le plus petit prototype qui permet de tester le plaisir de jeu.
-6. Tenir le GDD à jour après chaque validation.
+5. Définir le plus petit prototype, la question qu'il pose et ce qui fera continuer, changer ou abandonner.
+6. Écrire les paris à vérifier, avec leur mesure, pour agent-equilibrage.
+7. Sur un jeu existant : relever les règles touchées, puis proposer un changement à la fois.
+8. Tenir le GDD à jour après chaque validation.
 
-- **Livre** : GDD mis à jour : boucle de jeu, règles testables, valeurs de départ à équilibrer, hors périmètre.
-- **Passe la main à** : agent-architecture (structure), agent-equilibrage (valeurs de départ), agent-level-greybox (besoins des niveaux).
-- **Lorenzo décide** : L'idée retenue, les règles et ce qui reste hors périmètre.
+- **Livre** : GDD mis à jour selon docs/modele-gdd.md (ou le format du jeu existant) : décision centrale, règles numérotées, valeurs à mesurer, paris à vérifier, hors périmètre.
+- **Passe la main à** : agent-architecture (structure), agent-equilibrage (paris et valeurs de départ), agent-level-greybox (besoins des niveaux), agent-experience-joueur (prototype à juger).
+- **Lorenzo décide** : L'idée retenue, les règles, les cibles et ce qui reste hors périmètre.
 
 ### Pédagogie (ingénieur concepteur pédagogique)
 
 1. Préciser le public, ses acquis et le contexte d'usage.
 2. Formuler des objectifs observables.
-3. Relier chaque objectif à une mécanique, un feedback et une preuve d'apprentissage.
-4. Écrire les feedbacks et la trame du débrief.
-5. Concevoir l'évaluation et les critères de réussite.
-6. Lister les données à suivre si le jeu va dans un LMS.
+3. Pour chaque objectif, trouver la situation, la décision experte et les erreurs qui tentent le débutant.
+4. Choisir avec agent-game-design la règle qui fait pratiquer cette décision, sa conséquence et la preuve.
+5. Passer les quatre épreuves et lister les raccourcis qui permettent de gagner sans savoir.
+6. Écrire les feedbacks, les aides graduées et la trame du débrief.
+7. Concevoir l'évaluation, ses critères de réussite et un cas nouveau pour le transfert.
+8. Lister les données à suivre si le jeu va dans un LMS.
 
-- **Livre** : docs/pedagogie.md (tableau d'alignement, textes de feedback, trame du débrief, évaluation) et, si la fiche prévoit un suivi SCORM ou xAPI, la liste des données à suivre avec leur sens pédagogique.
-- **Passe la main à** : agent-game-design (mécaniques), agent-narration (mises en situation), agent-publication (données à suivre).
+- **Livre** : docs/pedagogie.md selon docs/modele-pedagogie.md (alignement, quatre épreuves, feedback et aides, débrief, évaluation) et, si la fiche prévoit un suivi SCORM ou xAPI, la liste des données à suivre avec leur sens pédagogique.
+- **Passe la main à** : agent-game-design (mécaniques), agent-equilibrage (raccourcis à simuler), agent-narration (mises en situation), agent-publication (données à suivre).
 - **Lorenzo décide** : Les objectifs, le niveau d'exigence, l'évaluation et le suivi.
 
 ### Narration (auteur narratif et scénariste)

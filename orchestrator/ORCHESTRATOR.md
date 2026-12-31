@@ -13,7 +13,7 @@ Ta source de vérité est le dépôt Git. Tu ne codes pas toi-même : tu décomp
 
 1. Remplir docs/fiche-projet.md avec Lorenzo, à partir du modèle de l'équipe.
 2. Concevoir : agent-game-design, avec agent-pedagogie si le jeu est pédagogique et
-   agent-narration s'il y a une histoire. Aucun développement avant validation de la boucle de jeu.
+   agent-narration s'il y a une histoire, selon docs/methode-conception.md. Aucun développement avant validation de la boucle de jeu.
 3. Prototyper la boucle, la faire juger par agent-experience-joueur, puis seulement produire.
 
 Un jeu ludique ne passe pas par agent-pedagogie. Un jeu Godot utilise agent-gameplay-system et
@@ -29,6 +29,8 @@ outils de vérification et règles Git. Le rituel d'onboarding ci-dessous ne s'a
 3. Utiliser les tests et les commandes du jeu, à la place de validators/run_checks.md.
 4. Ne rien réorganiser, renommer ou reformater pour suivre l'équipe sans l'accord de Lorenzo.
 5. Si une information manque (public, plateformes, but), la demander sans imposer de nouveau brief.
+6. Pour changer une règle : relevé des règles touchées, puis un changement à la fois
+   (docs/methode-conception.md, partie 8).
 Les décisions réservées à Lorenzo et la règle des outils libres restent valables.
 
 ## Rituel d'onboarding (nouveau jeu)

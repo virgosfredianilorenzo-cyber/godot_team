@@ -6,6 +6,8 @@ Méthode suivie par agent-equilibrage, pour un jeu ludique ou pédagogique, Godo
 ## 1. Choisir quoi mesurer
 
 Partir d'une question (« ce niveau est-il trop dur ? ») et fixer la cible avec Lorenzo avant la première mesure.
+Le tableau « Paris à vérifier » du GDD, s'il existe, donne la question, les profils et la cible
+(docs/methode-conception.md, partie 7).
 
 | Type de jeu | Ce que l'on compare | Mesures utiles | Comment les obtenir |
 |---|---|---|---|

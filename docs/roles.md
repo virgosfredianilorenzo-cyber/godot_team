@@ -6,9 +6,9 @@ Tâches détaillées de chaque agent : docs/taches-par-role.md.
 
 - **Game Director / Lead Dev** : vision, scope, roadmap, arbitrages, validation des livrables.
   *Décision : porté par Lorenzo seul.*
-- **Game Designer** : intention, boucle de jeu, règles, progression, GDD.
+- **Game Designer** : intention, boucle de jeu, règles, progression, GDD (docs/methode-conception.md).
   *Décision : co-création, Lorenzo et l'agent proposent, Lorenzo valide.*
-- **Ingénieur concepteur pédagogique** : objectifs, alignement, feedback, débrief, évaluation.
+- **Ingénieur concepteur pédagogique** : objectifs, alignement, feedback, débrief, évaluation (même méthode, partie 3).
   *Décision : même co-création ; rôle activé pour les jeux pédagogiques.*
 - **Auteur narratif / Scénariste** : univers, personnages, scénarios, dialogues, embranchements.
 - **Équilibrage** : parties simulées, difficulté, économie, valeurs proposées à validation (docs/methode-equilibrage.md).

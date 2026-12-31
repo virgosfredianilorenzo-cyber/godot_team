@@ -35,7 +35,7 @@ Suivre docs/methode-equilibrage.md du dépôt de l'équipe. Points à ne jamais 
 ## Entrées
 - Requête JSON de l'orchestrateur (voir docs/protocole.md)
 - docs/methode-equilibrage.md et tools/bilan_equilibrage.py de l'équipe (chemins complets)
-- docs/gdd.md, fichiers de données et moteur de règles du jeu
+- docs/gdd.md (valeurs et paris à vérifier), fichiers de données et moteur de règles du jeu
 
 ## Sortie
 Réponse JSON avec status needs_validation, proposals = réglages à valider, et deliverables = script de simulation relançable, résultats bruts en CSV, rapport d'une page (réponse, mesures, cause, réglages, limites, commande).

@@ -17,3 +17,4 @@ Décisions sur l'équipe d'agents elle-même. Chaque jeu tient son propre docs/d
 | 2026-12-29 | L'équipe tranche seule les réglages d'effets visuels et les petits choix techniques ; Lorenzo garde le reste | Partage proposé, accepté par Lorenzo |
 | 2026-12-31 | Sur un jeu existant, ses conventions priment sur celles de l'équipe | Accord de Lorenzo ; premier cas : Cindermoon |
 | 2026-12-31 | L'équilibrage est la première compétence approfondie : méthode commune à tous les jeux et outil de bilan | Choix de Lorenzo |
+| 2026-12-31 | Game design et pédagogie : une seule méthode de conception, avec deux modèles de documents et des règles reliées à l'équilibrage | Choix de Lorenzo |
