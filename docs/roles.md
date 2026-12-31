@@ -11,7 +11,7 @@ Tâches détaillées de chaque agent : docs/taches-par-role.md.
 - **Ingénieur concepteur pédagogique** : objectifs, alignement, feedback, débrief, évaluation.
   *Décision : même co-création ; rôle activé pour les jeux pédagogiques.*
 - **Auteur narratif / Scénariste** : univers, personnages, scénarios, dialogues, embranchements.
-- **Équilibrage** : parties simulées, difficulté, économie, valeurs proposées à validation.
+- **Équilibrage** : parties simulées, difficulté, économie, valeurs proposées à validation (docs/methode-equilibrage.md).
 - **Gameplay Programmer** : architecture Godot, systèmes de jeu, optimisation, CI.
   *Décision : GDScript + C# (C# notamment pour MeltySynth et le code managé). GDScript par défaut ;
   C# réservé aux jeux sans version web.*

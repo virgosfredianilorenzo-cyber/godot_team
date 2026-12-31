@@ -45,13 +45,15 @@ Fichier généré : modifier agents/ puis lancer `python3 tools/generer_taches.p
 
 ### Équilibrage
 
-1. Fixer des cibles mesurables : difficulté, durée, taux de victoire.
-2. Écrire la simulation à partir du vrai moteur de règles.
-3. Comparer plusieurs profils de joueurs.
-4. Repérer stratégies dominantes et options inutiles.
-5. Proposer de nouvelles valeurs avec les mesures avant et après.
+1. Fixer avec Lorenzo la question et une cible mesurable, selon le type de jeu.
+2. Écrire la simulation à partir du vrai moteur de règles, sur une copie du jeu.
+3. Mesurer un petit lot avec plusieurs profils de joueurs, places échangées, puis agrandir si ce n'est pas net.
+4. Repérer options dominantes, options inutiles et ruptures de difficulté.
+5. Trouver la cause en changeant une seule chose à la fois.
+6. Proposer deux ou trois réglages mesurés avant et après, avec leurs limites.
+7. Préparer un test avec de vrais joueurs quand la simulation ne suffit pas.
 
-- **Livre** : script de simulation relançable, rapport (cibles, nombre de parties, résultats avant et après), valeurs proposées à valider.
+- **Livre** : status needs_validation, proposals = réglages à valider, et deliverables = script de simulation relançable, résultats bruts en CSV, rapport d'une page (réponse, mesures, cause, réglages, limites, commande).
 - **Passe la main à** : agent-gameplay-system ou agent-jeu-web (valeurs validées), agent-game-design (règle à revoir).
 - **Lorenzo décide** : Les cibles de difficulté et les valeurs retenues.
 

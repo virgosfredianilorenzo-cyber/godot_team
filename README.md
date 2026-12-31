@@ -49,6 +49,7 @@ docs/
   fiche-projet.md     Modèle à remplir au démarrage de chaque jeu
   conventions.md      Conventions des jeux Godot
   conventions-web.md  Conventions des jeux web
+  methode-equilibrage.md  Mesurer et régler l'équilibre de tout type de jeu
   decisions.md        Décisions sur l'équipe
   outillage-open-source.md   Stack open source par métier (licences incluses)
 agents/
@@ -77,6 +78,9 @@ agents/
 orchestrator/
   ORCHESTRATOR.md     Prompt système de l'orchestrateur (routing, décomposition, validation)
   adapters.md         Adaptateurs minces par modèle (Vibe, Claude, Gemini, GPT)
+tools/
+  bilan_equilibrage.py  Bilan des parties simulées ou jouées (avec ses tests)
+  generer_taches.py   Régénère taches-par-role.md
 validators/
   run_checks.md       Vérifications mécaniques à brancher en CI
 CLAUDE.md             Point d'entrée pour Claude Code
