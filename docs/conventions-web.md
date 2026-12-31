@@ -10,6 +10,7 @@ src/engine.js      règles du jeu, sans DOM, exportées pour Node
 src/ui.js          écrans et interactions
 src/template.html  structure et styles
 src/scorm.js       suivi LMS, seulement si la fiche le prévoit
+textes/fr.json     textes du jeu, clés stables, un fichier par langue
 assets/            images, sons, polices
 tests/             tests du moteur (node --test)
 tools/             fabrication, simulation d'équilibrage, faux LMS de test
@@ -21,7 +22,9 @@ dist/              versions fabriquées
 - JavaScript moderne, camelCase, sans framework par défaut.
 - Le moteur ne lit ni l'écran ni l'horloge ; le hasard passe par un générateur à graine.
 - L'interface lit l'état et envoie des actions ; elle ne contient aucune règle.
-- Textes du jeu dans un fichier de langue avec des clés stables.
+- Textes du jeu dans textes/<langue>.json ; aucune phrase écrite dans src/.
+- Si le jeu doit s'ouvrir d'un double-clic : scripts classiques, car un navigateur refuse les modules lus depuis
+  un fichier. Le moteur s'exporte pour Node si `module` existe, et tools/ assemble un seul fichier dans dist/.
 
 ## Robustesse et sécurité
 - Le jeu s'ouvre sans internet, sauf décision contraire notée dans docs/decisions.md.

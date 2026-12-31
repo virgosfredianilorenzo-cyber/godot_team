@@ -10,7 +10,8 @@ Tâches détaillées de chaque agent : docs/taches-par-role.md.
   *Décision : co-création, Lorenzo et l'agent proposent, Lorenzo valide.*
 - **Ingénieur concepteur pédagogique** : objectifs, alignement, feedback, débrief, évaluation (même méthode, partie 3).
   *Décision : même co-création ; rôle activé pour les jeux pédagogiques.*
-- **Auteur narratif / Scénariste** : univers, personnages, scénarios, dialogues, embranchements.
+- **Auteur narratif / Scénariste** : univers, personnages, scénarios, dialogues, embranchements (docs/methode-narration.md).
+  *Décision : co-création, Lorenzo valide l'univers, le ton, les personnages et la fin.*
 - **Équilibrage** : parties simulées, difficulté, économie, valeurs proposées à validation (docs/methode-equilibrage.md).
 - **Gameplay Programmer** : architecture Godot, systèmes de jeu, optimisation, CI.
   *Décision : GDScript + C# (C# notamment pour MeltySynth et le code managé). GDScript par défaut ;
@@ -33,7 +34,7 @@ Tâches détaillées de chaque agent : docs/taches-par-role.md.
 - **QA / Playtester** : plans de test, rapports de bugs reproductibles, suivi des tickets.
   *Décision : tests manuels ET automatisés (gdUnit, CI).*
 - **Relecteur de code** : conformité, lisibilité, sécurité, verdict GO / NO-GO.
-- **Expérience joueur** : compréhension et divertissement, deux avis distincts.
+- **Expérience joueur** : compréhension et divertissement, deux avis distincts ; textes relus contre les règles.
   *Décision : séparé de la relecture du code.*
 - **Publication** : Linux, Windows, web, Android, paquet LMS (SCORM ou xAPI en option).
 - **Traducteur / Localisation** : traduction FR -> EN + ES des textes du jeu (CSV/PO Godot)

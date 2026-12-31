@@ -19,7 +19,7 @@ Control nodes et Theme dans Godot, HTML et CSS pour un jeu web.
 6. Vérifier contraste, taille des textes, clavier et sous-titres.
 
 ## Passe la main à
-agent-gameplay-system ou agent-jeu-web (comportement des écrans), agent-traduction (longueur des textes).
+agent-gameplay-system ou agent-jeu-web (comportement des écrans), agent-narration et agent-traduction (longueur des textes).
 
 ## Lorenzo décide
 La direction visuelle et les maquettes.

@@ -120,8 +120,10 @@ Modèles à copier dans le jeu : docs/modele-gdd.md et, pour un jeu pédagogique
   qu'agent-equilibrage pourra changer sans toucher aux règles.
 - **Les cas limites sont écrits** : égalité, zéro, plus rien à jouer, deux effets en même temps, abandon.
 - **Le hasard est décrit** : ce qui est tiré, quand, avec quelles chances, et ce que le joueur en sait.
+- **Ce qui est aussi de l'histoire** (raison cachée, camp, secret) : écrire ici les cas, leur clé et leur effet ;
+  agent-narration leur donne un contenu sous la même clé (docs/methode-narration.md, partie 2).
 - **Contrôle** : quelqu'un qui n'a que le document doit pouvoir jouer un tour. Jouer soi-même deux ou trois tours
-  à la main et noter chaque question restée sans réponse.
+  à la main, dont un qui commence par l'erreur la plus tentante, et noter chaque question restée sans réponse.
 
 ## 6. Prototyper pour répondre à une question
 

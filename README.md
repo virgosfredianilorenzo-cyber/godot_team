@@ -11,14 +11,14 @@ Chaque tâche métier est couverte par un **agent** défini ici comme un simple 
 un prompt système + un protocole d'échange en JSON. Un **orchestrateur** découpe les demandes,
 route les sous-tâches vers les bons agents et fait valider chaque livrable par une CI non-LLM.
 
-## Démarrer un nouveau jeu (rituel d'onboarding)
+## Démarrer un nouveau jeu
 
-1. **Interview de brief** : l'orchestrateur pose les questions (genre, scope, style, musique,
-   plateformes, publics, langues) et remplit GAME_BRIEF.md dans le repo du jeu.
-2. **Bootstrap** : arborescence Godot standard, autoloads, conventions du framework copiées.
-3. **Choix de stack audio** : natif / MeltySynth / sfizz / procédural, selon le brief.
-4. **Prototype immédiat** : une boucle de gameplay jouable en greybox sous 48h.
-5. **Roadmap** : prototype, vertical slice, alpha, beta, release.
+1. **Fiche projet** : l'orchestrateur la remplit avec Lorenzo (idée, public, univers, style, son, moteur, plateformes).
+2. **Conception** : règles, pédagogie si besoin, histoire s'il y en a une, validées ensemble.
+3. **Mise en place** : projet Godot ou web, selon la fiche.
+4. **Prototype** : la boucle de jeu, jouable et jugée avant toute production.
+5. **Étapes** : partie complète, contenu complet, version prête à diffuser.
+
 Traduction FR -> EN/ES prise en charge par agent-traduction (jeu + documentation).
 Le pipeline créatif est open source, à l'exception de Reaper, choisi pour la musique : Blender, Krita, Inkscape, Penpot, Audacity,
 et une stack audio libre (sfizz, TinySoundFont, SoLoud, miniaudio, Pure Data/hvcc, Faust).
@@ -42,14 +42,15 @@ et une stack audio libre (sfizz, TinySoundFont, SoLoud, miniaudio, Pure Data/hvc
 
 ```
 docs/
-  GAME_BRIEF.md       Template du Brief Jeu (paramètre tout le projet)
   roles.md            Rôles et tâches de l'équipe (référence métier)
   taches-par-role.md  Tâches détaillées des 22 agents (généré depuis agents/)
   protocole.md        Protocole d'échange orchestrateur <-> agent (JSON)
-  fiche-projet.md     Modèle à remplir au démarrage de chaque jeu
+  fiche-projet.md     Seul document de démarrage, à remplir pour chaque jeu
   conventions.md      Conventions des jeux Godot
   conventions-web.md  Conventions des jeux web
   methode-conception.md   D'une idée ou d'un objectif d'apprentissage à des règles jouables
+  methode-narration.md    Écrire une histoire et des dialogues qui respectent les règles
+  modele-narration.md     Modèle de la bible et du tableau des textes
   modele-gdd.md       Modèle du document de conception d'un jeu
   modele-pedagogie.md Modèle de la conception pédagogique d'un jeu
   exemples/           Trois essais de la méthode, avec leur simulation

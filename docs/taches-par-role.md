@@ -16,7 +16,7 @@ Fichier généré : modifier agents/ puis lancer `python3 tools/generer_taches.p
 8. Tenir le GDD à jour après chaque validation.
 
 - **Livre** : GDD mis à jour selon docs/modele-gdd.md (ou le format du jeu existant) : décision centrale, règles numérotées, valeurs à mesurer, paris à vérifier, hors périmètre.
-- **Passe la main à** : agent-architecture (structure), agent-equilibrage (paris et valeurs de départ), agent-level-greybox (besoins des niveaux), agent-experience-joueur (prototype à juger).
+- **Passe la main à** : agent-architecture (structure), agent-narration (cas et clés à mettre en histoire), agent-equilibrage (paris et valeurs de départ), agent-level-greybox (besoins des niveaux), agent-experience-joueur (prototype à juger).
 - **Lorenzo décide** : L'idée retenue, les règles, les cibles et ce qui reste hors périmètre.
 
 ### Pédagogie (ingénieur concepteur pédagogique)
@@ -36,15 +36,15 @@ Fichier généré : modifier agents/ puis lancer `python3 tools/generer_taches.p
 
 ### Narration (auteur narratif et scénariste)
 
-1. Proposer une note d'intention : ton, univers, enjeu.
-2. Créer les personnages et leur voix.
-3. Écrire le scénario et ses embranchements.
-4. Rédiger dialogues, textes d'ambiance et noms.
-5. Vérifier que chaque choix a une suite.
-6. Préparer les textes avec des clés stables.
+1. Proposer la place de l'histoire et une note d'intention : ton, univers, enjeu.
+2. Créer les personnages, leur voix et leurs pronoms.
+3. Accorder avec le game design ce qui est à la fois règle et histoire.
+4. Dresser le tableau des scènes ou des répliques à partir des règles.
+5. Rédiger dialogues, textes d'ambiance et noms, avec des clés stables.
+6. Relire chaque texte contre la règle qu'il porte.
 
-- **Livre** : bible, scénarios avec leurs embranchements, dialogues avec des clés stables, prêts pour agent-traduction.
-- **Passe la main à** : agent-gameplay-system ou agent-jeu-web (intégration), agent-traduction (textes validés).
+- **Livre** : bible (docs/narration/bible.md, selon docs/modele-narration.md), tableau des scènes ou des répliques, textes avec des clés stables au format du jeu, relecture contre les règles.
+- **Passe la main à** : agent-game-design (effet manquant ou règle ambiguë), agent-ux-ui (longueur des textes), agent-gameplay-system ou agent-jeu-web (intégration), agent-equilibrage (carte des chemins), agent-experience-joueur (seconde relecture), agent-traduction (textes validés).
 - **Lorenzo décide** : L'univers, le ton, les personnages et la fin.
 
 ### Équilibrage
@@ -138,7 +138,7 @@ Fichier généré : modifier agents/ puis lancer `python3 tools/generer_taches.p
 6. Vérifier contraste, taille des textes, clavier et sous-titres.
 
 - **Livre** : maquettes (SVG/PNG), thème et scènes UI Godot (.tres, .tscn) ou styles et écrans web, notes d'accessibilité.
-- **Passe la main à** : agent-gameplay-system ou agent-jeu-web (comportement des écrans), agent-traduction (longueur des textes).
+- **Passe la main à** : agent-gameplay-system ou agent-jeu-web (comportement des écrans), agent-narration et agent-traduction (longueur des textes).
 - **Lorenzo décide** : La direction visuelle et les maquettes.
 
 ### Blender 2D/3D
@@ -261,10 +261,11 @@ Fichier généré : modifier agents/ puis lancer `python3 tools/generer_taches.p
 2. Évaluer la compréhension du but, des règles et des échecs.
 3. Évaluer l'intérêt, le rythme et l'envie de rejouer.
 4. Rendre deux avis séparés et 3 priorités au plus.
-5. Préparer une grille de test pour de vrais joueurs.
+5. Relire les textes du jeu contre les règles.
+6. Préparer une grille de test pour de vrais joueurs.
 
-- **Livre** : rapport en deux parties (compréhension, divertissement), 3 priorités au plus, et une grille de test courte pour de vrais joueurs.
-- **Passe la main à** : agent-game-design (plaisir de jeu), agent-ux-ui (compréhension), agent-pedagogie (apprentissage).
+- **Livre** : rapport en deux parties (compréhension, divertissement), défauts trouvés dans les textes, 3 priorités au plus, et une grille de test courte pour de vrais joueurs.
+- **Passe la main à** : agent-game-design (plaisir de jeu), agent-narration (texte qui contredit une règle ou donne la réponse), agent-ux-ui (compréhension), agent-pedagogie (apprentissage).
 - **Lorenzo décide** : Les priorités à traiter et si le jeu est assez amusant.
 
 ## Diffusion

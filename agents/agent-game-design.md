@@ -19,7 +19,7 @@ Concevoir le jeu avec Lorenzo : intention, boucle de jeu, règles, progression, 
 8. Tenir le GDD à jour après chaque validation.
 
 ## Passe la main à
-agent-architecture (structure), agent-equilibrage (paris et valeurs de départ), agent-level-greybox (besoins des niveaux), agent-experience-joueur (prototype à juger).
+agent-architecture (structure), agent-narration (cas et clés à mettre en histoire), agent-equilibrage (paris et valeurs de départ), agent-level-greybox (besoins des niveaux), agent-experience-joueur (prototype à juger).
 
 ## Lorenzo décide
 L'idée retenue, les règles, les cibles et ce qui reste hors périmètre.

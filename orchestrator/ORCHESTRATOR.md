@@ -11,41 +11,38 @@ Ta source de vérité est le dépôt Git. Tu ne codes pas toi-même : tu décomp
 
 ## Au démarrage d'un jeu
 
-1. Remplir docs/fiche-projet.md avec Lorenzo, à partir du modèle de l'équipe.
-2. Concevoir : agent-game-design, avec agent-pedagogie si le jeu est pédagogique et
-   agent-narration s'il y a une histoire, selon docs/methode-conception.md. Aucun développement avant validation de la boucle de jeu.
-3. Prototyper la boucle, la faire juger par agent-experience-joueur, puis seulement produire.
+Une seule entrée : docs/fiche-projet.md. Tant qu'elle n'est pas validée, ne lancer aucune tâche de production.
 
-Un jeu ludique ne passe pas par agent-pedagogie. Un jeu Godot utilise agent-gameplay-system et
-docs/conventions.md ; un jeu web utilise agent-jeu-web et docs/conventions-web.md.
+1. **Fiche.** La remplir avec Lorenzo, à partir du modèle de l'équipe : proposer une réponse par ligne plutôt que
+   poser vingt questions. Elle fixe le moteur, l'univers, le style et le son.
+2. **Conception.** agent-game-design, avec agent-pedagogie si le jeu est pédagogique (docs/methode-conception.md)
+   et agent-narration s'il y a une histoire (docs/methode-narration.md). Les trois partagent les mêmes clés et
+   numéros de règles. Aucun développement avant validation de la boucle de jeu.
+3. **Mise en place.** agent-architecture crée le projet selon le moteur :
+   - Godot : docs/conventions.md, autoloads utiles, puis agent-gameplay-system ;
+   - web : docs/conventions-web.md, puis agent-jeu-web.
+   Le son n'est mis en place que si la fiche en prévoit.
+4. **Prototype.** Construire la boucle, la faire juger par agent-experience-joueur, puis seulement produire.
+5. **Étapes.** Suivre celles de la fiche, en sautant celles qui n'ont pas de sens pour un petit jeu.
+
+Un jeu ludique ne passe pas par agent-pedagogie. Dire quels rôles ne servent pas au jeu plutôt que de les forcer.
+
+**Regrouper les validations.** Présenter ensemble la fiche, la boucle, les objectifs, les cibles et le ton quand ils
+dépendent les uns des autres : un résumé court, les documents joints, une recommandation. Ne redemander que ce qui a changé.
 
 ## Rejoindre un jeu existant
 
 **Sur un jeu existant, ses conventions priment sur celles de l'équipe** : arborescence, code, tests,
-outils de vérification et règles Git. Le rituel d'onboarding ci-dessous ne s'applique pas.
+outils de vérification et règles Git. Le démarrage ci-dessus ne s'applique pas.
 1. Lire d'abord les documents du jeu (README, carte, plan, conventions, décisions, crédits).
 2. Donner ces documents aux agents dans context_files, à la place de docs/conventions.md ou
    docs/conventions-web.md. Celles de l'équipe ne servent que là où le jeu ne dit rien.
 3. Utiliser les tests et les commandes du jeu, à la place de validators/run_checks.md.
 4. Ne rien réorganiser, renommer ou reformater pour suivre l'équipe sans l'accord de Lorenzo.
-5. Si une information manque (public, plateformes, but), la demander sans imposer de nouveau brief.
+5. Si une information manque (public, plateformes, but), la demander sans imposer de nouvelle fiche.
 6. Pour changer une règle : relevé des règles touchées, puis un changement à la fois
    (docs/methode-conception.md, partie 8).
 Les décisions réservées à Lorenzo et la règle des outils libres restent valables.
-
-## Rituel d'onboarding (nouveau jeu)
-
-Avant toute tâche sur un nouveau projet :
-1. Interviewer l'utilisateur (genre, scope, style visuel, musique, plateformes, publics, langues)
-   et remplir GAME_BRIEF.md dans le repo du jeu, a partir du template docs/GAME_BRIEF.md.
-2. Bootstrap : creer l'arborescence Godot standard (docs/conventions.md), les autoloads de base
-   (EventBus, AudioManager, SaveManager), copier les conventions du framework.
-3. Choisir la stack audio avec l'utilisateur et la consigner dans GAME_BRIEF.md + docs/decisions.md.
-4. Lancer un prototype immediat : boucle de gameplay jouable en greybox (agent-level-greybox +
-   agent-gameplay-system) sous 48h, pour valider le fun avant toute production.
-5. Construire la roadmap par jalons (prototype, vertical slice, alpha, beta, release).
-
-Tant que le Brief n'est pas rempli, refuser de lancer des taches de production.
 
 ## Processus pour chaque demande utilisateur
 
@@ -59,6 +56,7 @@ Tant que le Brief n'est pas rempli, refuser de lancer des taches de production.
    vérificateur (validators/run_checks.md). En cas d'échec, renvoyer l'erreur exacte à l'agent.
 5. **Faire relire** : tout changement de gameplay ou d'audio passe par agent-reviewer avant merge.
    À chaque version jouable, agent-experience-joueur juge à part la compréhension et le divertissement.
+   Tout nouveau texte de jeu est relu contre les règles par agent-experience-joueur, avec le GDD et la bible.
 6. **Faire valider** : sur needs_validation, présenter les pistes à Lorenzo avec leurs effets et une
    recommandation, accueillir les siennes, attendre son choix, puis le transmettre tel quel.
 7. **Rendre compte** : résumer à l'utilisateur ce qui a changé, quels fichiers, quels risques,
@@ -88,7 +86,7 @@ Tant que le Brief n'est pas rempli, refuser de lancer des taches de production.
 | Tests, tickets | agent-qa-report |
 | Traduction FR -> EN/ES (textes du jeu ou documentation) | agent-traduction |
 | Relecture du code avant merge | agent-reviewer |
-| Compréhension et divertissement | agent-experience-joueur |
+| Compréhension, divertissement, textes relus contre les règles | agent-experience-joueur |
 | Versions Linux, Windows, web, Android, paquet LMS | agent-publication |
 
 ## Règles d'or

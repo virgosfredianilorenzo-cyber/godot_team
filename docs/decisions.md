@@ -18,3 +18,5 @@ Décisions sur l'équipe d'agents elle-même. Chaque jeu tient son propre docs/d
 | 2026-12-31 | Sur un jeu existant, ses conventions priment sur celles de l'équipe | Accord de Lorenzo ; premier cas : Cindermoon |
 | 2026-12-31 | L'équilibrage est la première compétence approfondie : méthode commune à tous les jeux et outil de bilan | Choix de Lorenzo |
 | 2026-12-31 | Game design et pédagogie : une seule méthode de conception, avec deux modèles de documents et des règles reliées à l'équilibrage | Choix de Lorenzo |
+| 2026-12-31 | Méthode et modèle de narration ; textes relus contre les règles par agent-experience-joueur | Accord de Lorenzo après l'essai de l'équipe sur un mini-jeu : un indice écrit pour un seul cas donnait la réponse |
+| 2026-12-31 | La fiche projet est le seul document de démarrage ; GAME_BRIEF.md est retiré, ses rubriques utiles y sont reprises | Accord de Lorenzo : deux démarrages concurrents, dont un seulement pour Godot |
